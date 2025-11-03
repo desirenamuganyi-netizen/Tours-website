@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DESIRES TOURS AND TRAVEL | Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container">
+      <h1 class="logo">DESIRE TOURS<span> AND TRAVEL</span></h1>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="destination.html">Destinations</a></li>
+          <li><a href="tour.html">Tours</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero-slider">
+    <div class="slide fade">
+      <img src="images/source-of-the-nile (1).jpg" alt="Source of the Nile">
+      <div class="caption">
+        <h2>Discover the Source of the Nile</h2>
+        <p>Experience the magic of Jinja’s most iconic attraction.</p>
+        <a href="tours.html" class="btn">Book Now</a>
+      </div>
+    </div>
+  
+    <div class="slide fade">
+      <img src="images/Whitewater.jpg" alt="White Water Rafting">
+      <div class="caption">
+        <h2>Thrilling White Water Rafting</h2>
+        <p>Feel the adrenaline on the world’s longest river.</p>
+        <a href="tours.html" class="btn">Book Now</a>
+      </div>
+    </div>
+  
+    <div class="slide fade">
+      <img src="images/african_lion_700.webp" alt="Nature & Wildlife">
+      <div class="caption">
+        <h2>Explore Nature & Wildlife</h2>
+        <p>Discover Uganda’s beauty and hidden treasures.</p>
+        <a href="tours.html" class="btn">Book Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- POPULAR DESTINATIONS -->
+  <section class="destinations">
+    <h2>Popular Destinations</h2>
+    <div class="destination-grid">
+      <div class="destination-card">
+        <img src="images/Source-of-the-Nile.jpg" alt="Source of the Nile">
+        <h3>Source of the Nile</h3>
+      </div>
+      <div class="destination-card">
+        <img src="images/Murchison-Falls-Victoria-Nile-River-Uganda.webp" alt="Murchison Falls">
+        <h3>Murchison Falls</h3>
+      </div>
+      <div class="destination-card">
+        <img src="images/ssese-island.jpg" alt="Ssese Islands">
+        <h3>Ssese Islands</h3>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- FEATURED TOURS -->
+  <section class="tours">
+    <h2>Featured Tours (international prices)</h2>
+    <div class="tour-grid">
+      <div class="tour-card">
+        <h3>Jinja Adventure Tour</h3>
+        <p>2 Days | From $150</p>
+        <a href="tour.html" class="btn">View Details</a>
+      </div>
+      <div class="tour-card">
+        <h3>Wildlife Safari</h3>
+        <p>4 Days | From $300</p>
+        <a href="tour.html" class="btn">View Details</a>
+      </div>
+      <div class="tour-card">
+        <h3>Cultural Experience</h3>
+        <p>3 Days | From $200</p>
+        <a href="tour.html" class="btn">View Details</a>
+      </div>
+    </div>
+
+    
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 DESIRE TOURS AND TRAVEL. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Slider functionality
+    let slideIndex = 1;
+    
+    function showSlides() {
+      const slides = document.querySelectorAll('.slide');
+      slides.forEach(slide => {
+        slide.style.display = 'none';
+      });
+      
+      if (slideIndex > slides.length) {
+        slideIndex = 1;
+      }
+      
+      slides[slideIndex - 1].style.display = 'block';
+    }
+    
+    function nextSlide() {
+      slideIndex++;
+      showSlides();
+    }
+    
+    // Show first slide and auto-advance every 5 seconds
+    showSlides();
+    setInterval(nextSlide, 5000);
+  </script>
+
+</body>
+</html>
